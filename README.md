@@ -1,6 +1,6 @@
 # Integrated Social Media Content Intelligence System (Instagram & TikTok)
 
-Aplikasi analitik dan intelijen konten media sosial terpadu berbasis **Python, SQLite, Scikit-Learn, NetworkX, dan Streamlit (Dark Obsidian UI)** yang difokuskan pada **Instagram** dan **TikTok**.
+Aplikasi analitik dan intelijen konten media sosial terpadu berbasis **Python, SQLite, Scikit-Learn, NetworkX, dan Streamlit** yang difokuskan pada **Instagram** dan **TikTok**.
 
 ## Arsitektur Utama & Workspace
 
